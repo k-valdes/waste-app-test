@@ -1,0 +1,527 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.7.0
+2 info using node@v25.4.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\User\waste-app-test\.npmrc
+5 silly config load:file:C:\Users\User\.npmrc
+6 silly config load:file:C:\Users\User\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install jest
+8 verbose argv "install" "--save-dev" "jest"
+9 verbose logfile logs-max:10 dir:C:\Users\User\waste-app-test\clean\_logs\2026-04-07T05_15_28_467Z-
+10 verbose logfile C:\Users\User\waste-app-test\clean\_logs\2026-04-07T05_15_28_467Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+13 silly idealTree buildDeps
+14 silly fetch manifest jest@*
+15 silly packumentCache full:https://registry.npmjs.org/jest cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/jest 8163ms (cache revalidated)
+17 silly packumentCache full:https://registry.npmjs.org/jest set size:855903 disposed:false
+18 silly fetch manifest node-notifier@^8.0.1 || ^9.0.0 || ^10.0.0
+19 silly packumentCache full:https://registry.npmjs.org/node-notifier cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/node-notifier 407ms (cache revalidated)
+21 silly packumentCache full:https://registry.npmjs.org/node-notifier set size:171533 disposed:false
+22 silly placeDep ROOT jest@30.3.0 OK for: waste-app-test@1.0.0 want: *
+23 silly fetch manifest @jest/core@30.3.0
+24 silly packumentCache full:https://registry.npmjs.org/@jest%2fcore cache-miss
+25 silly fetch manifest @jest/types@30.3.0
+26 silly packumentCache full:https://registry.npmjs.org/@jest%2ftypes cache-miss
+27 silly fetch manifest import-local@^3.2.0
+28 silly packumentCache full:https://registry.npmjs.org/import-local cache-miss
+29 http fetch GET 200 https://registry.npmjs.org/import-local 1524ms (cache revalidated)
+30 silly packumentCache full:https://registry.npmjs.org/import-local set size:24258 disposed:false
+31 silly fetch manifest jest-cli@30.3.0
+32 silly packumentCache full:https://registry.npmjs.org/jest-cli cache-miss
+33 http fetch GET 200 https://registry.npmjs.org/jest-cli 1164ms (cache revalidated)
+34 silly packumentCache full:https://registry.npmjs.org/jest-cli set size:1172264 disposed:false
+35 http fetch GET 200 https://registry.npmjs.org/@jest%2ftypes 3193ms (cache revalidated)
+36 silly packumentCache full:https://registry.npmjs.org/@jest%2ftypes set size:288723 disposed:false
+37 http fetch GET 200 https://registry.npmjs.org/@jest%2fcore 3943ms (cache revalidated)
+38 silly packumentCache full:https://registry.npmjs.org/@jest%2fcore set size:624059 disposed:false
+39 silly placeDep ROOT @jest/core@30.3.0 OK for: jest@30.3.0 want: 30.3.0
+40 silly placeDep ROOT @jest/types@30.3.0 OK for: jest@30.3.0 want: 30.3.0
+41 silly placeDep ROOT import-local@3.2.0 OK for: jest@30.3.0 want: ^3.2.0
+42 silly placeDep ROOT jest-cli@30.3.0 OK for: jest@30.3.0 want: 30.3.0
+43 silly fetch manifest @jest/console@30.3.0
+44 silly packumentCache full:https://registry.npmjs.org/@jest%2fconsole cache-miss
+45 silly fetch manifest @jest/pattern@30.0.1
+46 silly packumentCache full:https://registry.npmjs.org/@jest%2fpattern cache-miss
+47 silly fetch manifest @jest/reporters@30.3.0
+48 silly packumentCache full:https://registry.npmjs.org/@jest%2freporters cache-miss
+49 http fetch GET 200 https://registry.npmjs.org/@jest%2freporters 545ms (cache revalidated)
+50 silly packumentCache full:https://registry.npmjs.org/@jest%2freporters set size:560007 disposed:false
+51 silly fetch manifest @jest/test-result@30.3.0
+52 silly packumentCache full:https://registry.npmjs.org/@jest%2ftest-result cache-miss
+53 http fetch GET 200 https://registry.npmjs.org/@jest%2fpattern 731ms (cache revalidated)
+54 silly packumentCache full:https://registry.npmjs.org/@jest%2fpattern set size:15296 disposed:false
+55 silly fetch manifest @jest/transform@30.3.0
+56 silly packumentCache full:https://registry.npmjs.org/@jest%2ftransform cache-miss
+57 http fetch GET 200 https://registry.npmjs.org/@jest%2ftest-result 788ms (cache revalidated)
+58 silly packumentCache full:https://registry.npmjs.org/@jest%2ftest-result set size:343000 disposed:false
+59 silly fetch manifest @types/node@*
+60 silly packumentCache full:https://registry.npmjs.org/@types%2fnode cache-miss
+61 http fetch GET 200 https://registry.npmjs.org/@jest%2fconsole 1498ms (cache revalidated)
+62 silly packumentCache full:https://registry.npmjs.org/@jest%2fconsole set size:332185 disposed:false
+63 silly fetch manifest ansi-escapes@^4.3.2
+64 silly packumentCache full:https://registry.npmjs.org/ansi-escapes cache-miss
+65 http fetch GET 200 https://registry.npmjs.org/@jest%2ftransform 902ms (cache revalidated)
+66 silly packumentCache full:https://registry.npmjs.org/@jest%2ftransform set size:463781 disposed:false
+67 silly fetch manifest chalk@^4.1.2
+68 silly packumentCache full:https://registry.npmjs.org/chalk cache-miss
+69 http fetch GET 200 https://registry.npmjs.org/@types%2fnode 661ms (cache revalidated)
+70 silly packumentCache full:https://registry.npmjs.org/@types%2fnode set size:10968423 disposed:false
+71 silly fetch manifest ci-info@^4.2.0
+72 silly packumentCache full:https://registry.npmjs.org/ci-info cache-miss
+73 http fetch GET 200 https://registry.npmjs.org/ansi-escapes 830ms (cache revalidated)
+74 silly packumentCache full:https://registry.npmjs.org/ansi-escapes set size:70915 disposed:false
+75 silly fetch manifest exit-x@^0.2.2
+76 silly packumentCache full:https://registry.npmjs.org/exit-x cache-miss
+77 http fetch GET 200 https://registry.npmjs.org/chalk 694ms (cache revalidated)
+78 silly packumentCache full:https://registry.npmjs.org/chalk set size:117861 disposed:false
+79 silly fetch manifest graceful-fs@^4.2.11
+80 silly packumentCache full:https://registry.npmjs.org/graceful-fs cache-miss
+81 http fetch GET 200 https://registry.npmjs.org/ci-info 307ms (cache revalidated)
+82 silly packumentCache full:https://registry.npmjs.org/ci-info set size:91363 disposed:false
+83 silly fetch manifest jest-changed-files@30.3.0
+84 silly packumentCache full:https://registry.npmjs.org/jest-changed-files cache-miss
+85 http fetch GET 200 https://registry.npmjs.org/graceful-fs 446ms (cache revalidated)
+86 silly packumentCache full:https://registry.npmjs.org/graceful-fs set size:124285 disposed:false
+87 silly fetch manifest jest-config@30.3.0
+88 silly packumentCache full:https://registry.npmjs.org/jest-config cache-miss
+89 http fetch GET 200 https://registry.npmjs.org/jest-changed-files 316ms (cache revalidated)
+90 silly packumentCache full:https://registry.npmjs.org/jest-changed-files set size:403887 disposed:false
+91 silly fetch manifest jest-haste-map@30.3.0
+92 silly packumentCache full:https://registry.npmjs.org/jest-haste-map cache-miss
+93 http fetch GET 200 https://registry.npmjs.org/exit-x 612ms (cache revalidated)
+94 silly packumentCache full:https://registry.npmjs.org/exit-x set size:6761 disposed:false
+95 silly fetch manifest jest-message-util@30.3.0
+96 silly packumentCache full:https://registry.npmjs.org/jest-message-util cache-miss
+97 http cache https://registry.npmjs.org/jest-message-util 7ms (cache hit)
+98 silly packumentCache full:https://registry.npmjs.org/jest-message-util set size:514568 disposed:false
+99 silly fetch manifest jest-regex-util@30.0.1
+100 silly packumentCache full:https://registry.npmjs.org/jest-regex-util cache-miss
+101 http cache https://registry.npmjs.org/jest-regex-util 10ms (cache hit)
+102 silly packumentCache full:https://registry.npmjs.org/jest-regex-util set size:229345 disposed:false
+103 silly fetch manifest jest-resolve@30.3.0
+104 silly packumentCache full:https://registry.npmjs.org/jest-resolve cache-miss
+105 http cache https://registry.npmjs.org/jest-resolve 7ms (cache hit)
+106 silly packumentCache full:https://registry.npmjs.org/jest-resolve set size:656119 disposed:false
+107 silly fetch manifest jest-resolve-dependencies@30.3.0
+108 silly packumentCache full:https://registry.npmjs.org/jest-resolve-dependencies cache-miss
+109 http cache https://registry.npmjs.org/jest-resolve-dependencies 8ms (cache hit)
+110 silly packumentCache full:https://registry.npmjs.org/jest-resolve-dependencies set size:629126 disposed:false
+111 silly fetch manifest jest-runner@30.3.0
+112 silly packumentCache full:https://registry.npmjs.org/jest-runner cache-miss
+113 http cache https://registry.npmjs.org/jest-runner 6ms (cache hit)
+114 silly packumentCache full:https://registry.npmjs.org/jest-runner set size:715140 disposed:false
+115 silly fetch manifest jest-runtime@30.3.0
+116 silly packumentCache full:https://registry.npmjs.org/jest-runtime cache-miss
+117 http cache https://registry.npmjs.org/jest-runtime 7ms (cache hit)
+118 silly packumentCache full:https://registry.npmjs.org/jest-runtime set size:896543 disposed:false
+119 silly fetch manifest jest-snapshot@30.3.0
+120 silly packumentCache full:https://registry.npmjs.org/jest-snapshot cache-miss
+121 http cache https://registry.npmjs.org/jest-snapshot 6ms (cache hit)
+122 silly packumentCache full:https://registry.npmjs.org/jest-snapshot set size:775222 disposed:false
+123 silly fetch manifest jest-util@30.3.0
+124 silly packumentCache full:https://registry.npmjs.org/jest-util cache-miss
+125 http cache https://registry.npmjs.org/jest-util 6ms (cache hit)
+126 silly packumentCache full:https://registry.npmjs.org/jest-util set size:583957 disposed:false
+127 silly fetch manifest jest-validate@30.3.0
+128 silly packumentCache full:https://registry.npmjs.org/jest-validate cache-miss
+129 http cache https://registry.npmjs.org/jest-validate 6ms (cache hit)
+130 silly packumentCache full:https://registry.npmjs.org/jest-validate set size:564124 disposed:false
+131 silly fetch manifest jest-watcher@30.3.0
+132 silly packumentCache full:https://registry.npmjs.org/jest-watcher cache-miss
+133 http cache https://registry.npmjs.org/jest-watcher 7ms (cache hit)
+134 silly packumentCache full:https://registry.npmjs.org/jest-watcher set size:389646 disposed:false
+135 silly fetch manifest pretty-format@30.3.0
+136 silly packumentCache full:https://registry.npmjs.org/pretty-format cache-miss
+137 http cache https://registry.npmjs.org/pretty-format 9ms (cache hit)
+138 silly packumentCache full:https://registry.npmjs.org/pretty-format set size:593858 disposed:false
+139 silly fetch manifest slash@^3.0.0
+140 silly packumentCache full:https://registry.npmjs.org/slash cache-miss
+141 http cache https://registry.npmjs.org/slash 5ms (cache hit)
+142 silly packumentCache full:https://registry.npmjs.org/slash set size:20337 disposed:false
+143 silly fetch manifest @jest/schemas@30.0.5
+144 silly packumentCache full:https://registry.npmjs.org/@jest%2fschemas cache-miss
+145 http cache https://registry.npmjs.org/@jest%2fschemas 4ms (cache hit)
+146 silly packumentCache full:https://registry.npmjs.org/@jest%2fschemas set size:68580 disposed:false
+147 silly fetch manifest @types/istanbul-lib-coverage@^2.0.6
+148 silly packumentCache full:https://registry.npmjs.org/@types%2fistanbul-lib-coverage cache-miss
+149 http cache https://registry.npmjs.org/@types%2fistanbul-lib-coverage 10ms (cache hit)
+150 silly packumentCache full:https://registry.npmjs.org/@types%2fistanbul-lib-coverage set size:18110 disposed:false
+151 silly fetch manifest @types/istanbul-reports@^3.0.4
+152 silly packumentCache full:https://registry.npmjs.org/@types%2fistanbul-reports cache-miss
+153 http cache https://registry.npmjs.org/@types%2fistanbul-reports 6ms (cache hit)
+154 silly packumentCache full:https://registry.npmjs.org/@types%2fistanbul-reports set size:17607 disposed:false
+155 silly fetch manifest @types/yargs@^17.0.33
+156 silly packumentCache full:https://registry.npmjs.org/@types%2fyargs cache-miss
+157 http cache https://registry.npmjs.org/@types%2fyargs 11ms (cache hit)
+158 silly packumentCache full:https://registry.npmjs.org/@types%2fyargs set size:390540 disposed:false
+159 silly fetch manifest pkg-dir@^4.2.0
+160 silly packumentCache full:https://registry.npmjs.org/pkg-dir cache-miss
+161 http fetch GET 200 https://registry.npmjs.org/jest-haste-map 370ms (cache revalidated)
+162 silly packumentCache full:https://registry.npmjs.org/jest-haste-map set size:688422 disposed:false
+163 silly fetch manifest resolve-cwd@^3.0.0
+164 silly packumentCache full:https://registry.npmjs.org/resolve-cwd cache-miss
+165 http cache https://registry.npmjs.org/pkg-dir 18ms (cache hit)
+166 silly packumentCache full:https://registry.npmjs.org/pkg-dir set size:30166 disposed:false
+167 silly fetch manifest jest-config@30.3.0
+168 silly packumentCache full:https://registry.npmjs.org/jest-config cache-miss
+169 http cache https://registry.npmjs.org/resolve-cwd 12ms (cache hit)
+170 silly packumentCache full:https://registry.npmjs.org/resolve-cwd set size:8449 disposed:false
+171 silly fetch manifest yargs@^17.7.2
+172 silly packumentCache full:https://registry.npmjs.org/yargs cache-miss
+173 http cache https://registry.npmjs.org/yargs 17ms (cache hit)
+174 silly packumentCache full:https://registry.npmjs.org/yargs set size:743056 disposed:false
+175 http fetch GET 200 https://registry.npmjs.org/jest-config 778ms (cache revalidated)
+176 silly packumentCache full:https://registry.npmjs.org/jest-config set size:854902 disposed:false
+177 http fetch GET 200 https://registry.npmjs.org/jest-config 1213ms (cache revalidated)
+178 silly packumentCache full:https://registry.npmjs.org/jest-config set size:854902 disposed:false
+179 silly packumentCache full:https://registry.npmjs.org/jest-config dispose
+180 silly fetch manifest esbuild-register@>=3.4.0
+181 silly packumentCache full:https://registry.npmjs.org/esbuild-register cache-miss
+182 http cache https://registry.npmjs.org/esbuild-register 5ms (cache hit)
+183 silly packumentCache full:https://registry.npmjs.org/esbuild-register set size:76572 disposed:false
+184 silly fetch manifest esbuild@>=0.12 <1
+185 silly packumentCache full:https://registry.npmjs.org/esbuild cache-miss
+186 http fetch GET 200 https://registry.npmjs.org/esbuild 17538ms (cache miss)
+187 silly packumentCache full:https://registry.npmjs.org/esbuild set size:undefined disposed:false
+188 silly fetch manifest ts-node@>=9.0.0
+189 silly packumentCache full:https://registry.npmjs.org/ts-node cache-miss
+190 http fetch GET 200 https://registry.npmjs.org/ts-node 22056ms (cache miss)
+191 silly packumentCache full:https://registry.npmjs.org/ts-node set size:undefined disposed:false
+192 silly fetch manifest @swc/core@>=1.2.50
+193 silly packumentCache full:https://registry.npmjs.org/@swc%2fcore cache-miss
+194 http fetch GET https://registry.npmjs.org/@swc%2fcore attempt 1 failed with ECONNRESET
+195 http fetch GET https://registry.npmjs.org/@swc%2fcore attempt 2 failed with ECONNRESET
+196 http fetch GET https://registry.npmjs.org/@swc%2fcore attempt 3 failed with ECONNRESET
+197 silly fetch manifest @swc/wasm@>=1.2.50
+198 silly packumentCache full:https://registry.npmjs.org/@swc%2fwasm cache-miss
+199 http fetch GET 200 https://registry.npmjs.org/@swc%2fwasm 37611ms (cache miss)
+200 silly packumentCache full:https://registry.npmjs.org/@swc%2fwasm set size:undefined disposed:false
+201 silly fetch manifest typescript@>=2.7
+202 silly packumentCache full:https://registry.npmjs.org/typescript cache-miss
+203 http fetch GET 200 https://registry.npmjs.org/typescript 122651ms (cache miss)
+204 silly packumentCache full:https://registry.npmjs.org/typescript set size:undefined disposed:false
+205 silly placeDep ROOT @jest/console@30.3.0 OK for: @jest/core@30.3.0 want: 30.3.0
+206 silly placeDep ROOT @jest/pattern@30.0.1 OK for: @jest/core@30.3.0 want: 30.0.1
+207 silly placeDep ROOT @jest/reporters@30.3.0 OK for: @jest/core@30.3.0 want: 30.3.0
+208 silly placeDep ROOT @jest/test-result@30.3.0 OK for: @jest/core@30.3.0 want: 30.3.0
+209 silly placeDep ROOT @jest/transform@30.3.0 OK for: @jest/core@30.3.0 want: 30.3.0
+210 silly placeDep ROOT @types/node@25.5.2 OK for: @jest/core@30.3.0 want: *
+211 silly placeDep ROOT ansi-escapes@4.3.2 OK for: @jest/core@30.3.0 want: ^4.3.2
+212 silly placeDep ROOT chalk@4.1.2 OK for: @jest/core@30.3.0 want: ^4.1.2
+213 silly placeDep ROOT ci-info@4.4.0 OK for: @jest/core@30.3.0 want: ^4.2.0
+214 silly placeDep ROOT exit-x@0.2.2 OK for: @jest/core@30.3.0 want: ^0.2.2
+215 silly placeDep ROOT graceful-fs@4.2.11 OK for: @jest/core@30.3.0 want: ^4.2.11
+216 silly placeDep ROOT jest-changed-files@30.3.0 OK for: @jest/core@30.3.0 want: 30.3.0
+217 silly placeDep ROOT jest-config@30.3.0 OK for: @jest/core@30.3.0 want: 30.3.0
+218 silly placeDep ROOT jest-haste-map@30.3.0 OK for: @jest/core@30.3.0 want: 30.3.0
+219 silly placeDep ROOT jest-message-util@30.3.0 OK for: @jest/core@30.3.0 want: 30.3.0
+220 silly placeDep ROOT jest-regex-util@30.0.1 OK for: @jest/core@30.3.0 want: 30.0.1
+221 silly placeDep ROOT jest-resolve@30.3.0 OK for: @jest/core@30.3.0 want: 30.3.0
+222 silly placeDep ROOT jest-resolve-dependencies@30.3.0 OK for: @jest/core@30.3.0 want: 30.3.0
+223 silly placeDep ROOT jest-runner@30.3.0 OK for: @jest/core@30.3.0 want: 30.3.0
+224 silly placeDep ROOT jest-runtime@30.3.0 OK for: @jest/core@30.3.0 want: 30.3.0
+225 silly placeDep ROOT jest-snapshot@30.3.0 OK for: @jest/core@30.3.0 want: 30.3.0
+226 silly placeDep ROOT jest-util@30.3.0 OK for: @jest/core@30.3.0 want: 30.3.0
+227 silly placeDep ROOT jest-validate@30.3.0 OK for: @jest/core@30.3.0 want: 30.3.0
+228 silly placeDep ROOT jest-watcher@30.3.0 OK for: @jest/core@30.3.0 want: 30.3.0
+229 silly placeDep ROOT pretty-format@30.3.0 OK for: @jest/core@30.3.0 want: 30.3.0
+230 silly placeDep ROOT slash@3.0.0 OK for: @jest/core@30.3.0 want: ^3.0.0
+231 silly fetch manifest @bcoe/v8-coverage@^0.2.3
+232 silly packumentCache full:https://registry.npmjs.org/@bcoe%2fv8-coverage cache-miss
+233 silly fetch manifest @jridgewell/trace-mapping@^0.3.25
+234 silly packumentCache full:https://registry.npmjs.org/@jridgewell%2ftrace-mapping cache-miss
+235 silly fetch manifest collect-v8-coverage@^1.0.2
+236 silly packumentCache full:https://registry.npmjs.org/collect-v8-coverage cache-miss
+237 http fetch GET 200 https://registry.npmjs.org/@bcoe%2fv8-coverage 2379ms (cache miss)
+238 silly packumentCache full:https://registry.npmjs.org/@bcoe%2fv8-coverage set size:undefined disposed:false
+239 silly fetch manifest glob@^10.5.0
+240 silly packumentCache full:https://registry.npmjs.org/glob cache-miss
+241 http fetch GET 200 https://registry.npmjs.org/collect-v8-coverage 11182ms (cache miss)
+242 silly packumentCache full:https://registry.npmjs.org/collect-v8-coverage set size:undefined disposed:false
+243 silly fetch manifest istanbul-lib-coverage@^3.0.0
+244 silly packumentCache full:https://registry.npmjs.org/istanbul-lib-coverage cache-miss
+245 http fetch GET 200 https://registry.npmjs.org/glob 12553ms (cache miss)
+246 silly packumentCache full:https://registry.npmjs.org/glob set size:undefined disposed:false
+247 silly fetch manifest istanbul-lib-instrument@^6.0.0
+248 silly packumentCache full:https://registry.npmjs.org/istanbul-lib-instrument cache-miss
+249 http fetch GET 200 https://registry.npmjs.org/istanbul-lib-instrument 11405ms (cache miss)
+250 silly packumentCache full:https://registry.npmjs.org/istanbul-lib-instrument set size:undefined disposed:false
+251 silly fetch manifest istanbul-lib-report@^3.0.0
+252 silly packumentCache full:https://registry.npmjs.org/istanbul-lib-report cache-miss
+253 http fetch GET 200 https://registry.npmjs.org/@jridgewell%2ftrace-mapping 29073ms (cache miss)
+254 silly packumentCache full:https://registry.npmjs.org/@jridgewell%2ftrace-mapping set size:undefined disposed:false
+255 silly fetch manifest istanbul-lib-source-maps@^5.0.0
+256 silly packumentCache full:https://registry.npmjs.org/istanbul-lib-source-maps cache-miss
+257 http fetch GET 200 https://registry.npmjs.org/istanbul-lib-coverage 18053ms (cache miss)
+258 silly packumentCache full:https://registry.npmjs.org/istanbul-lib-coverage set size:undefined disposed:false
+259 silly fetch manifest istanbul-reports@^3.1.3
+260 silly packumentCache full:https://registry.npmjs.org/istanbul-reports cache-miss
+261 http fetch GET 200 https://registry.npmjs.org/istanbul-lib-report 5142ms (cache miss)
+262 silly packumentCache full:https://registry.npmjs.org/istanbul-lib-report set size:undefined disposed:false
+263 silly fetch manifest jest-worker@30.3.0
+264 silly packumentCache full:https://registry.npmjs.org/jest-worker cache-miss
+265 http fetch GET 200 https://registry.npmjs.org/istanbul-lib-source-maps 3744ms (cache miss)
+266 silly packumentCache full:https://registry.npmjs.org/istanbul-lib-source-maps set size:undefined disposed:false
+267 silly fetch manifest string-length@^4.0.2
+268 silly packumentCache full:https://registry.npmjs.org/string-length cache-miss
+269 http fetch GET 200 https://registry.npmjs.org/string-length 1047ms (cache miss)
+270 silly packumentCache full:https://registry.npmjs.org/string-length set size:undefined disposed:false
+271 silly fetch manifest v8-to-istanbul@^9.0.1
+272 silly packumentCache full:https://registry.npmjs.org/v8-to-istanbul cache-miss
+273 http fetch GET 200 https://registry.npmjs.org/istanbul-reports 9660ms (cache miss)
+274 silly packumentCache full:https://registry.npmjs.org/istanbul-reports set size:undefined disposed:false
+275 silly fetch manifest @babel/core@^7.27.4
+276 silly packumentCache full:https://registry.npmjs.org/@babel%2fcore cache-miss
+277 http fetch GET 200 https://registry.npmjs.org/v8-to-istanbul 12822ms (cache miss)
+278 silly packumentCache full:https://registry.npmjs.org/v8-to-istanbul set size:undefined disposed:false
+279 silly fetch manifest babel-plugin-istanbul@^7.0.1
+280 silly packumentCache full:https://registry.npmjs.org/babel-plugin-istanbul cache-miss
+281 http fetch GET 200 https://registry.npmjs.org/babel-plugin-istanbul 2522ms (cache miss)
+282 silly packumentCache full:https://registry.npmjs.org/babel-plugin-istanbul set size:undefined disposed:false
+283 silly fetch manifest convert-source-map@^2.0.0
+284 silly packumentCache full:https://registry.npmjs.org/convert-source-map cache-miss
+285 http fetch GET 200 https://registry.npmjs.org/@babel%2fcore 10348ms (cache miss)
+286 silly packumentCache full:https://registry.npmjs.org/@babel%2fcore set size:undefined disposed:false
+287 silly fetch manifest fast-json-stable-stringify@^2.1.0
+288 silly packumentCache full:https://registry.npmjs.org/fast-json-stable-stringify cache-miss
+289 http fetch GET 200 https://registry.npmjs.org/fast-json-stable-stringify 2009ms (cache miss)
+290 silly packumentCache full:https://registry.npmjs.org/fast-json-stable-stringify set size:undefined disposed:false
+291 silly fetch manifest pirates@^4.0.7
+292 silly packumentCache full:https://registry.npmjs.org/pirates cache-miss
+293 http fetch GET 200 https://registry.npmjs.org/pirates 2083ms (cache miss)
+294 silly packumentCache full:https://registry.npmjs.org/pirates set size:undefined disposed:false
+295 silly fetch manifest write-file-atomic@^5.0.1
+296 silly packumentCache full:https://registry.npmjs.org/write-file-atomic cache-miss
+297 http fetch GET 200 https://registry.npmjs.org/write-file-atomic 4372ms (cache miss)
+298 silly packumentCache full:https://registry.npmjs.org/write-file-atomic set size:undefined disposed:false
+299 silly fetch manifest undici-types@~7.18.0
+300 silly packumentCache full:https://registry.npmjs.org/undici-types cache-miss
+301 http fetch GET 200 https://registry.npmjs.org/convert-source-map 9409ms (cache miss)
+302 silly packumentCache full:https://registry.npmjs.org/convert-source-map set size:undefined disposed:false
+303 silly fetch manifest type-fest@^0.21.3
+304 silly packumentCache full:https://registry.npmjs.org/type-fest cache-miss
+305 http fetch GET 200 https://registry.npmjs.org/jest-worker 30896ms (cache miss)
+306 silly packumentCache full:https://registry.npmjs.org/jest-worker set size:undefined disposed:false
+307 silly fetch manifest ansi-styles@^4.1.0
+308 silly packumentCache full:https://registry.npmjs.org/ansi-styles cache-miss
+309 http fetch GET 200 https://registry.npmjs.org/undici-types 4689ms (cache miss)
+310 silly packumentCache full:https://registry.npmjs.org/undici-types set size:undefined disposed:false
+311 silly fetch manifest supports-color@^7.1.0
+312 silly packumentCache full:https://registry.npmjs.org/supports-color cache-miss
+313 http fetch GET 200 https://registry.npmjs.org/ansi-styles 3990ms (cache miss)
+314 silly packumentCache full:https://registry.npmjs.org/ansi-styles set size:undefined disposed:false
+315 silly fetch manifest execa@^5.1.1
+316 silly packumentCache full:https://registry.npmjs.org/execa cache-miss
+317 http fetch GET 200 https://registry.npmjs.org/supports-color 4000ms (cache miss)
+318 silly packumentCache full:https://registry.npmjs.org/supports-color set size:undefined disposed:false
+319 silly fetch manifest p-limit@^3.1.0
+320 silly packumentCache full:https://registry.npmjs.org/p-limit cache-miss
+321 http fetch GET 200 https://registry.npmjs.org/p-limit 3343ms (cache miss)
+322 silly packumentCache full:https://registry.npmjs.org/p-limit set size:undefined disposed:false
+323 silly fetch manifest @jest/get-type@30.1.0
+324 silly packumentCache full:https://registry.npmjs.org/@jest%2fget-type cache-miss
+325 http fetch GET 200 https://registry.npmjs.org/@jest%2fget-type 1256ms (cache miss)
+326 silly packumentCache full:https://registry.npmjs.org/@jest%2fget-type set size:undefined disposed:false
+327 silly fetch manifest @jest/test-sequencer@30.3.0
+328 silly packumentCache full:https://registry.npmjs.org/@jest%2ftest-sequencer cache-miss
+329 http fetch GET 200 https://registry.npmjs.org/execa 10968ms (cache miss)
+330 silly packumentCache full:https://registry.npmjs.org/execa set size:undefined disposed:false
+331 silly fetch manifest babel-jest@30.3.0
+332 silly packumentCache full:https://registry.npmjs.org/babel-jest cache-miss
+333 http fetch GET 200 https://registry.npmjs.org/type-fest 20500ms (cache miss)
+334 silly packumentCache full:https://registry.npmjs.org/type-fest set size:undefined disposed:false
+335 silly fetch manifest deepmerge@^4.3.1
+336 silly packumentCache full:https://registry.npmjs.org/deepmerge cache-miss
+337 http fetch GET 200 https://registry.npmjs.org/deepmerge 4566ms (cache miss)
+338 silly packumentCache full:https://registry.npmjs.org/deepmerge set size:undefined disposed:false
+339 silly fetch manifest jest-circus@30.3.0
+340 silly packumentCache full:https://registry.npmjs.org/jest-circus cache-miss
+341 http fetch GET 200 https://registry.npmjs.org/@jest%2ftest-sequencer 17872ms (cache miss)
+342 silly packumentCache full:https://registry.npmjs.org/@jest%2ftest-sequencer set size:undefined disposed:false
+343 silly fetch manifest jest-docblock@30.2.0
+344 silly packumentCache full:https://registry.npmjs.org/jest-docblock cache-miss
+345 http fetch GET 200 https://registry.npmjs.org/jest-docblock 11538ms (cache miss)
+346 silly packumentCache full:https://registry.npmjs.org/jest-docblock set size:undefined disposed:false
+347 silly fetch manifest jest-environment-node@30.3.0
+348 silly packumentCache full:https://registry.npmjs.org/jest-environment-node cache-miss
+349 http fetch GET 200 https://registry.npmjs.org/jest-circus 16839ms (cache miss)
+350 silly packumentCache full:https://registry.npmjs.org/jest-circus set size:undefined disposed:false
+351 silly fetch manifest parse-json@^5.2.0
+352 silly packumentCache full:https://registry.npmjs.org/parse-json cache-miss
+353 http fetch GET 200 https://registry.npmjs.org/babel-jest 24725ms (cache miss)
+354 silly packumentCache full:https://registry.npmjs.org/babel-jest set size:undefined disposed:false
+355 silly fetch manifest strip-json-comments@^3.1.1
+356 silly packumentCache full:https://registry.npmjs.org/strip-json-comments cache-miss
+357 http fetch GET 200 https://registry.npmjs.org/parse-json 1873ms (cache miss)
+358 silly packumentCache full:https://registry.npmjs.org/parse-json set size:undefined disposed:false
+359 silly fetch manifest anymatch@^3.1.3
+360 silly packumentCache full:https://registry.npmjs.org/anymatch cache-miss
+361 http fetch GET 200 https://registry.npmjs.org/anymatch 1661ms (cache miss)
+362 silly packumentCache full:https://registry.npmjs.org/anymatch set size:undefined disposed:false
+363 silly fetch manifest fb-watchman@^2.0.2
+364 silly packumentCache full:https://registry.npmjs.org/fb-watchman cache-miss
+365 http fetch GET 200 https://registry.npmjs.org/strip-json-comments 2750ms (cache miss)
+366 silly packumentCache full:https://registry.npmjs.org/strip-json-comments set size:undefined disposed:false
+367 silly fetch manifest picomatch@^4.0.3
+368 silly packumentCache full:https://registry.npmjs.org/picomatch cache-miss
+369 http fetch GET 200 https://registry.npmjs.org/fb-watchman 4177ms (cache miss)
+370 silly packumentCache full:https://registry.npmjs.org/fb-watchman set size:undefined disposed:false
+371 silly fetch manifest walker@^1.0.8
+372 silly packumentCache full:https://registry.npmjs.org/walker cache-miss
+373 http fetch GET 200 https://registry.npmjs.org/picomatch 3999ms (cache miss)
+374 silly packumentCache full:https://registry.npmjs.org/picomatch set size:undefined disposed:false
+375 silly fetch manifest fsevents@^2.3.3
+376 silly packumentCache full:https://registry.npmjs.org/fsevents cache-miss
+377 http fetch GET 200 https://registry.npmjs.org/walker 1033ms (cache miss)
+378 silly packumentCache full:https://registry.npmjs.org/walker set size:undefined disposed:false
+379 silly fetch manifest @babel/code-frame@^7.27.1
+380 silly packumentCache full:https://registry.npmjs.org/@babel%2fcode-frame cache-miss
+381 http fetch GET 200 https://registry.npmjs.org/fsevents 5029ms (cache miss)
+382 silly packumentCache full:https://registry.npmjs.org/fsevents set size:undefined disposed:false
+383 silly fetch manifest @types/stack-utils@^2.0.3
+384 silly packumentCache full:https://registry.npmjs.org/@types%2fstack-utils cache-miss
+385 http fetch GET 200 https://registry.npmjs.org/@babel%2fcode-frame 5012ms (cache miss)
+386 silly packumentCache full:https://registry.npmjs.org/@babel%2fcode-frame set size:undefined disposed:false
+387 silly fetch manifest stack-utils@^2.0.6
+388 silly packumentCache full:https://registry.npmjs.org/stack-utils cache-miss
+389 http fetch GET 200 https://registry.npmjs.org/@types%2fstack-utils 1897ms (cache miss)
+390 silly packumentCache full:https://registry.npmjs.org/@types%2fstack-utils set size:undefined disposed:false
+391 silly fetch manifest jest-pnp-resolver@^1.2.3
+392 silly packumentCache full:https://registry.npmjs.org/jest-pnp-resolver cache-miss
+393 http fetch GET 200 https://registry.npmjs.org/stack-utils 2227ms (cache miss)
+394 silly packumentCache full:https://registry.npmjs.org/stack-utils set size:undefined disposed:false
+395 silly fetch manifest unrs-resolver@^1.7.11
+396 silly packumentCache full:https://registry.npmjs.org/unrs-resolver cache-miss
+397 http fetch GET 200 https://registry.npmjs.org/jest-pnp-resolver 1290ms (cache miss)
+398 silly packumentCache full:https://registry.npmjs.org/jest-pnp-resolver set size:undefined disposed:false
+399 silly fetch manifest @jest/environment@30.3.0
+400 silly packumentCache full:https://registry.npmjs.org/@jest%2fenvironment cache-miss
+401 http fetch GET 200 https://registry.npmjs.org/unrs-resolver 4436ms (cache miss)
+402 silly packumentCache full:https://registry.npmjs.org/unrs-resolver set size:undefined disposed:false
+403 silly fetch manifest emittery@^0.13.1
+404 silly packumentCache full:https://registry.npmjs.org/emittery cache-miss
+405 http fetch GET 200 https://registry.npmjs.org/jest-environment-node 33190ms (cache miss)
+406 silly packumentCache full:https://registry.npmjs.org/jest-environment-node set size:undefined disposed:false
+407 silly fetch manifest jest-leak-detector@30.3.0
+408 silly packumentCache full:https://registry.npmjs.org/jest-leak-detector cache-miss
+409 http fetch GET 200 https://registry.npmjs.org/emittery 16527ms (cache miss)
+410 silly packumentCache full:https://registry.npmjs.org/emittery set size:undefined disposed:false
+411 silly fetch manifest source-map-support@0.5.13
+412 silly packumentCache full:https://registry.npmjs.org/source-map-support cache-miss
+413 http fetch GET 200 https://registry.npmjs.org/@jest%2fenvironment 21059ms (cache miss)
+414 silly packumentCache full:https://registry.npmjs.org/@jest%2fenvironment set size:undefined disposed:false
+415 silly fetch manifest @jest/fake-timers@30.3.0
+416 silly packumentCache full:https://registry.npmjs.org/@jest%2ffake-timers cache-miss
+417 http fetch GET 200 https://registry.npmjs.org/source-map-support 7710ms (cache miss)
+418 silly packumentCache full:https://registry.npmjs.org/source-map-support set size:undefined disposed:false
+419 silly fetch manifest @jest/globals@30.3.0
+420 silly packumentCache full:https://registry.npmjs.org/@jest%2fglobals cache-miss
+421 http fetch GET 200 https://registry.npmjs.org/@jest%2fglobals 12646ms (cache miss)
+422 silly packumentCache full:https://registry.npmjs.org/@jest%2fglobals set size:undefined disposed:false
+423 silly fetch manifest @jest/source-map@30.0.1
+424 silly packumentCache full:https://registry.npmjs.org/@jest%2fsource-map cache-miss
+425 http fetch GET 200 https://registry.npmjs.org/@jest%2ffake-timers 23138ms (cache miss)
+426 silly packumentCache full:https://registry.npmjs.org/@jest%2ffake-timers set size:undefined disposed:false
+427 silly fetch manifest cjs-module-lexer@^2.1.0
+428 silly packumentCache full:https://registry.npmjs.org/cjs-module-lexer cache-miss
+429 http fetch GET 200 https://registry.npmjs.org/@jest%2fsource-map 6973ms (cache miss)
+430 silly packumentCache full:https://registry.npmjs.org/@jest%2fsource-map set size:undefined disposed:false
+431 silly fetch manifest jest-mock@30.3.0
+432 silly packumentCache full:https://registry.npmjs.org/jest-mock cache-miss
+433 http fetch GET 200 https://registry.npmjs.org/cjs-module-lexer 5895ms (cache miss)
+434 silly packumentCache full:https://registry.npmjs.org/cjs-module-lexer set size:undefined disposed:false
+435 silly fetch manifest strip-bom@^4.0.0
+436 silly packumentCache full:https://registry.npmjs.org/strip-bom cache-miss
+437 http fetch GET 200 https://registry.npmjs.org/strip-bom 2269ms (cache miss)
+438 silly packumentCache full:https://registry.npmjs.org/strip-bom set size:undefined disposed:false
+439 silly fetch manifest @babel/generator@^7.27.5
+440 silly packumentCache full:https://registry.npmjs.org/@babel%2fgenerator cache-miss
+441 http fetch GET 200 https://registry.npmjs.org/@babel%2fgenerator 19796ms (cache miss)
+442 silly packumentCache full:https://registry.npmjs.org/@babel%2fgenerator set size:undefined disposed:false
+443 silly fetch manifest @babel/plugin-syntax-jsx@^7.27.1
+444 silly packumentCache full:https://registry.npmjs.org/@babel%2fplugin-syntax-jsx cache-miss
+445 http fetch GET 200 https://registry.npmjs.org/jest-leak-detector 58715ms (cache miss)
+446 silly packumentCache full:https://registry.npmjs.org/jest-leak-detector set size:undefined disposed:false
+447 silly fetch manifest @babel/plugin-syntax-typescript@^7.27.1
+448 silly packumentCache full:https://registry.npmjs.org/@babel%2fplugin-syntax-typescript cache-miss
+449 http fetch GET 200 https://registry.npmjs.org/jest-mock 30794ms (cache miss)
+450 silly packumentCache full:https://registry.npmjs.org/jest-mock set size:undefined disposed:false
+451 silly fetch manifest @babel/types@^7.27.3
+452 silly packumentCache full:https://registry.npmjs.org/@babel%2ftypes cache-miss
+453 http fetch GET 200 https://registry.npmjs.org/@babel%2fplugin-syntax-jsx 10021ms (cache miss)
+454 silly packumentCache full:https://registry.npmjs.org/@babel%2fplugin-syntax-jsx set size:undefined disposed:false
+455 silly fetch manifest @jest/expect-utils@30.3.0
+456 silly packumentCache full:https://registry.npmjs.org/@jest%2fexpect-utils cache-miss
+457 http fetch GET 200 https://registry.npmjs.org/@jest%2fexpect-utils 9777ms (cache miss)
+458 silly packumentCache full:https://registry.npmjs.org/@jest%2fexpect-utils set size:undefined disposed:false
+459 silly fetch manifest @jest/snapshot-utils@30.3.0
+460 silly packumentCache full:https://registry.npmjs.org/@jest%2fsnapshot-utils cache-miss
+461 http fetch GET 200 https://registry.npmjs.org/@jest%2fsnapshot-utils 1393ms (cache miss)
+462 silly packumentCache full:https://registry.npmjs.org/@jest%2fsnapshot-utils set size:undefined disposed:false
+463 silly fetch manifest babel-preset-current-node-syntax@^1.2.0
+464 silly packumentCache full:https://registry.npmjs.org/babel-preset-current-node-syntax cache-miss
+465 http fetch GET 200 https://registry.npmjs.org/babel-preset-current-node-syntax 1772ms (cache miss)
+466 silly packumentCache full:https://registry.npmjs.org/babel-preset-current-node-syntax set size:undefined disposed:false
+467 silly fetch manifest expect@30.3.0
+468 silly packumentCache full:https://registry.npmjs.org/expect cache-miss
+469 http fetch GET 200 https://registry.npmjs.org/@babel%2fplugin-syntax-typescript 26289ms (cache miss)
+470 silly packumentCache full:https://registry.npmjs.org/@babel%2fplugin-syntax-typescript set size:undefined disposed:false
+471 silly fetch manifest jest-diff@30.3.0
+472 silly packumentCache full:https://registry.npmjs.org/jest-diff cache-miss
+473 http fetch GET 200 https://registry.npmjs.org/@babel%2ftypes 23785ms (cache miss)
+474 silly packumentCache full:https://registry.npmjs.org/@babel%2ftypes set size:undefined disposed:false
+475 silly fetch manifest jest-matcher-utils@30.3.0
+476 silly packumentCache full:https://registry.npmjs.org/jest-matcher-utils cache-miss
+477 http fetch GET 200 https://registry.npmjs.org/expect 27907ms (cache miss)
+478 silly packumentCache full:https://registry.npmjs.org/expect set size:undefined disposed:false
+479 silly fetch manifest semver@^7.7.2
+480 silly packumentCache full:https://registry.npmjs.org/semver cache-miss
+481 http fetch GET 200 https://registry.npmjs.org/semver 14665ms (cache miss)
+482 silly packumentCache full:https://registry.npmjs.org/semver set size:undefined disposed:false
+483 silly fetch manifest synckit@^0.11.8
+484 silly packumentCache full:https://registry.npmjs.org/synckit cache-miss
+485 http fetch GET 200 https://registry.npmjs.org/synckit 9665ms (cache miss)
+486 silly packumentCache full:https://registry.npmjs.org/synckit set size:undefined disposed:false
+487 silly fetch manifest camelcase@^6.3.0
+488 silly packumentCache full:https://registry.npmjs.org/camelcase cache-miss
+489 http fetch GET 200 https://registry.npmjs.org/jest-matcher-utils 47469ms (cache miss)
+490 silly packumentCache full:https://registry.npmjs.org/jest-matcher-utils set size:undefined disposed:false
+491 silly fetch manifest leven@^3.1.0
+492 silly packumentCache full:https://registry.npmjs.org/leven cache-miss
+493 http fetch GET 200 https://registry.npmjs.org/camelcase 6188ms (cache miss)
+494 silly packumentCache full:https://registry.npmjs.org/camelcase set size:undefined disposed:false
+495 silly fetch manifest ansi-styles@^5.2.0
+496 silly packumentCache full:https://registry.npmjs.org/ansi-styles cache-miss
+497 http cache https://registry.npmjs.org/ansi-styles 59ms (cache hit)
+498 silly packumentCache full:https://registry.npmjs.org/ansi-styles set size:63233 disposed:false
+499 silly fetch manifest react-is@^18.3.1
+500 silly packumentCache full:https://registry.npmjs.org/react-is cache-miss
+501 http fetch GET 200 https://registry.npmjs.org/leven 4940ms (cache miss)
+502 silly packumentCache full:https://registry.npmjs.org/leven set size:undefined disposed:false
+503 http fetch GET 200 https://registry.npmjs.org/jest-diff 59895ms (cache miss)
+504 silly packumentCache full:https://registry.npmjs.org/jest-diff set size:undefined disposed:false
+505 silly placeDep ROOT @bcoe/v8-coverage@0.2.3 OK for: @jest/reporters@30.3.0 want: ^0.2.3
+506 silly placeDep ROOT @jridgewell/trace-mapping@0.3.31 OK for: @jest/reporters@30.3.0 want: ^0.3.25
+507 silly placeDep ROOT collect-v8-coverage@1.0.3 OK for: @jest/reporters@30.3.0 want: ^1.0.2
+508 silly placeDep ROOT glob@10.5.0 OK for: @jest/reporters@30.3.0 want: ^10.5.0
+509 silly placeDep ROOT istanbul-lib-coverage@3.2.2 OK for: @jest/reporters@30.3.0 want: ^3.0.0
+510 silly placeDep ROOT istanbul-lib-instrument@6.0.3 OK for: @jest/reporters@30.3.0 want: ^6.0.0
+511 silly placeDep ROOT istanbul-lib-report@3.0.1 OK for: @jest/reporters@30.3.0 want: ^3.0.0
+512 silly placeDep ROOT istanbul-lib-source-maps@5.0.6 OK for: @jest/reporters@30.3.0 want: ^5.0.0
+513 silly placeDep ROOT istanbul-reports@3.2.0 OK for: @jest/reporters@30.3.0 want: ^3.1.3
+514 silly placeDep ROOT jest-worker@30.3.0 OK for: @jest/reporters@30.3.0 want: 30.3.0
+515 silly placeDep ROOT string-length@4.0.2 OK for: @jest/reporters@30.3.0 want: ^4.0.2
+516 silly placeDep ROOT v8-to-istanbul@9.3.0 OK for: @jest/reporters@30.3.0 want: ^9.0.1
+517 silly fetch manifest @jridgewell/resolve-uri@^3.1.0
+518 silly packumentCache full:https://registry.npmjs.org/@jridgewell%2fresolve-uri cache-miss
+519 silly fetch manifest @jridgewell/sourcemap-codec@^1.4.14
+520 silly packumentCache full:https://registry.npmjs.org/@jridgewell%2fsourcemap-codec cache-miss
+521 silly fetch manifest minipass@^7.1.2
+522 silly packumentCache full:https://registry.npmjs.org/minipass cache-miss
+523 http fetch GET https://registry.npmjs.org/@jridgewell%2fresolve-uri attempt 1 failed with ECONNRESET
+524 http fetch GET https://registry.npmjs.org/@jridgewell%2fsourcemap-codec attempt 1 failed with ENOTFOUND
+525 http fetch GET https://registry.npmjs.org/minipass attempt 1 failed with ENOTFOUND
+526 http fetch GET https://registry.npmjs.org/@jridgewell%2fresolve-uri attempt 2 failed with ENOENT
